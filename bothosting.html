@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adven HOSTING™ – Bot Hosting</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top right, #3b0a57, #120018);
+      color: #fff;
+    }
+
+    /* Navbar */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 64px;
+    }
+
+    header h1 {
+      font-size: 26px;
+      font-weight: 800;
+      color: #c084fc;
+    }
+
+    header h1 span {
+      color: #fff;
+    }
+
+    nav a {
+      margin: 0 14px;
+      text-decoration: none;
+      color: #d1c4e9;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #c084fc;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #a855f7, #d946ef);
+      border: none;
+      padding: 10px 22px;
+      border-radius: 999px;
+      color: #fff;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 80px 64px;
+      text-align: center;
+    }
+
+    .hero small {
+      color: #c084fc;
+      letter-spacing: 1px;
+      font-size: 13px;
+    }
+
+    .hero h2 {
+      font-size: 52px;
+      font-weight: 800;
+      margin: 18px 0;
+    }
+
+    .hero h2 span {
+      color: #c084fc;
+    }
+
+    .hero p {
+      max-width: 640px;
+      margin: auto;
+      color: #d1c4e9;
+      font-size: 15px;
+    }
+    .bot-hero {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  padding: 64px 64px;
+  gap: 60px;
+}
+
+.bot-hero-text small {
+  color: #c084fc;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+.bot-hero-text h2 {
+  font-size: 56px;
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 18px 0;
+}
+
+.bot-hero-text h2 span {
+  color: #c084fc;
+}
+
+.bot-hero-text p {
+  max-width: 520px;
+  color: #d1c4e9;
+  font-size: 15px;
+}
+
+/* Image Card */
+.bot-hero-image {
+  background: linear-gradient(
+    145deg,
+    rgba(168, 85, 247, 0.35),
+    rgba(88, 28, 135, 0.25)
+  );
+  border-radius: 36px;
+  padding: 42px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 60px 60px rgba(168, 85, 247, 0.45);
+}
+
+.bot-hero-image img {
+  max-width: 100%;
+  height: auto;
+  filter: drop-shadow(0 20px 40px rgba(0,0,0,0.6));
+}
+
+/* Mobile */
+@media (max-width: 900px) {
+  .bot-hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .bot-hero-text p {
+    margin: auto;
+  }
+}
+
+    /* Plans */
+.plans {
+  padding: 40px 64px 80px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 in a row */
+  gap: 28px;
+}
+@media (max-width: 1100px) {
+  .plans {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .plans {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+    .plan-card {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 26px;
+      padding: 32px;
+      transition: 0.3s;
+      position: relative;
+    }
+
+    .plan-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 30px 80px rgba(168,85,247,0.35);
+    }
+
+    .plan-card h3 {
+      font-size: 22px;
+      color: #c084fc;
+      margin-bottom: 12px;
+    }
+
+    .plan-specs {
+      font-size: 14px;
+      color: #d1c4e9;
+      line-height: 1.8;
+      margin-bottom: 18px;
+    }
+
+    .price {
+      font-size: 24px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 18px;
+    }
+
+    .price span {
+      font-size: 14px;
+      color: #a78bfa;
+      font-weight: 400;
+    }
+
+    footer {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding: 24px;
+      text-align: center;
+      color: #a78bfa;
+      font-size: 13px;
+    }
+
+    @media (max-width: 900px) {
+      header {
+        flex-direction: column;
+        gap: 12px;
+      }
+    }
+                .discord-button {
+  display: inline-block;
+  background-color: #5865F2; /* Discord blurple */
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+  transition: background 0.3s;
+}
+
+.discord-button:hover {
+  background-color: #4752C4;
+}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Adven <span>HOSTING</span>™</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="gameservers.html">Game Servers</a>
+    <a href="bothosting.html">Bot Hosting</a>
+    <a href="v2ray.html">V2ray</a>
+    <a href="webhosting.html">Web Hosting</a>
+    <a href="#">Support</a>
+    <a href="https://discord.gg/V7SWszA5" target="_blank" class="discord-button">
+  Join Discord
+</a>
+
+  </nav>
+</header>
+
+<section class="bot-hero">
+  <div class="bot-hero-text">
+    <small>BOT HOSTING</small>
+    <h2>
+      Powerful <span>Bot</span><br>
+      Hosting<br>
+      Plans
+    </h2>
+    <p>
+      Host Discord, Telegram, WhatsApp and custom bots with high uptime,
+      instant deployment and scalable performance.
+    </p>
+  </div>
+
+  <div class="bot-hero-image">
+    <img src="bot.png" alt="Bot Hosting">
+  </div>
+</section>
+
+
+<section class="plans">
+
+  <div class="plan-card">
+    <h3>Starter Bot</h3>
+    <div class="plan-specs">
+      ⚙️ CPU: 1 Core<br>
+      🧠 RAM: 1GB<br>
+      💾 Storage: 5GB<br>
+      🤖 Max Bots: 1
+    </div>
+    <div class="price">LKR 300 <span>/ $1</span></div>
+    <button class="btn-primary">Order Now</button>
+  </div>
+
+  <div class="plan-card">
+    <h3>Growth Bot</h3>
+    <div class="plan-specs">
+      ⚙️ CPU: 2 Cores<br>
+      🧠 RAM: 2GB<br>
+      💾 Storage: 10GB<br>
+      🤖 Max Bots: 2
+    </div>
+    <div class="price">LKR 600 <span>/ $2</span></div>
+    <button class="btn-primary">Order Now</button>
+  </div>
+
+  <div class="plan-card">
+    <h3>Pro Bot</h3>
+    <div class="plan-specs">
+      ⚙️ CPU: 4 Cores<br>
+      🧠 RAM: 4GB<br>
+      💾 Storage: 20GB<br>
+      🤖 Max Bots: 4
+    </div>
+    <div class="price">LKR 1,200 <span>/ $4</span></div>
+    <button class="btn-primary">Order Now</button>
+  </div>
+
+  <div class="plan-card">
+    <h3>Advanced Bot</h3>
+    <div class="plan-specs">
+      ⚙️ CPU: 6 Cores<br>
+      🧠 RAM: 8GB<br>
+      💾 Storage: 40GB<br>
+      🤖 Max Bots: 6
+    </div>
+    <div class="price">LKR 1,800 <span>/ $6</span></div>
+    <button class="btn-primary">Order Now</button>
+  </div>
+
+  <div class="plan-card">
+    <h3>Elite Bot</h3>
+    <div class="plan-specs">
+      ⚙️ CPU: 8 Cores<br>
+      🧠 RAM: 16GB<br>
+      💾 Storage: 80GB<br>
+      🤖 Max Bots: 10+<br>
+      💎 Priority Support
+    </div>
+    <div class="price">LKR 2,400 <span>/ $8</span></div>
+    <button class="btn-primary">Order Now</button>
+  </div>
+
+  <div class="plan-card">
+    <h3>Ultimate Bot</h3>
+    <div class="plan-specs">
+      ⚙️ CPU: 12 Cores<br>
+      🧠 RAM: 24GB<br>
+      💾 Storage: 120GB<br>
+      🤖 Unlimited Bots<br>
+      💎 Top Priority Support
+    </div>
+    <div class="price">LKR 3,600 <span>/ $12</span></div>
+    <button class="btn-primary">Order Now</button>
+  </div>
+
+</section>
+
+
+<footer>
+  © 2026 Adven HOSTING™. All rights reserved.
+</footer>
+
+</body>
+</html>

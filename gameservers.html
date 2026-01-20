@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adven HOSTING™ – Game Server Hosting</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top right, #3b0a57, #120018);
+      color: #fff;
+    }
+
+    /* Navbar */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 64px;
+    }
+
+    header h1 {
+      font-size: 26px;
+      font-weight: 800;
+      color: #c084fc;
+    }
+
+    header h1 span {
+      color: #fff;
+    }
+
+    nav a {
+      margin: 0 14px;
+      text-decoration: none;
+      color: #d1c4e9;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #c084fc;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #a855f7, #d946ef);
+      border: none;
+      padding: 10px 22px;
+      border-radius: 999px;
+      color: #fff;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    /* Hero */
+    .hero {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      align-items: center;
+      padding: 80px 64px;
+      gap: 40px;
+    }
+
+    .hero small {
+      color: #c084fc;
+      font-size: 13px;
+      letter-spacing: 1px;
+    }
+
+    .hero h2 {
+      font-size: 54px;
+      line-height: 1.1;
+      margin: 18px 0;
+      font-weight: 800;
+    }
+
+    .hero h2 span {
+      color: #c084fc;
+    }
+
+    .hero p {
+      max-width: 520px;
+      color: #d1c4e9;
+      margin-bottom: 32px;
+    }
+
+    .hero-buttons button {
+      margin-right: 14px;
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid #a855f7;
+      padding: 10px 22px;
+      border-radius: 999px;
+      color: #c084fc;
+      cursor: pointer;
+    }
+
+    /* Server Illustration */
+    .server-box {
+      width: 320px;
+      height: 320px;
+      margin: auto;
+      background: linear-gradient(145deg, rgba(168,85,247,0.25), rgba(236,72,153,0.15));
+      border-radius: 28px;
+      box-shadow: 0 40px 120px rgba(168,85,247,0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      color: #c084fc;
+      font-weight: 700;
+    }
+
+    /* Features */
+    .features {
+      padding: 40px 64px 80px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
+    }
+
+    .feature-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 22px;
+      padding: 28px;
+      transition: 0.3s;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 60px rgba(168,85,247,0.25);
+    }
+
+    .feature-card h3 {
+      margin-bottom: 10px;
+      color: #c084fc;
+    }
+
+    .feature-card p {
+      color: #d1c4e9;
+      font-size: 14px;
+    }
+
+    footer {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding: 24px;
+      text-align: center;
+      color: #a78bfa;
+      font-size: 13px;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+    }
+        .discord-button {
+  display: inline-block;
+  background-color: #5865F2; /* Discord blurple */
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+  transition: background 0.3s;
+}
+
+.discord-button:hover {
+  background-color: #4752C4;
+}
+  </style>
+</head>
+<body>
+
+<header>
+    <h1>Adven <span>HOSTING</span>™</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="gameservers.html">Game Servers</a>
+        <a href="bothosting.html">Bot Hosting</a>
+        <a href="v2ray.html">V2ray</a>
+        <a href="webhosting.html">Web Hosting</a>
+        <a href="#">Support</a>
+         <a href="https://discord.gg/V7SWszA5" target="_blank" class="discord-button">
+  Join Discord
+</a>
+    </nav>
+</header>
+
+
+<!-- Game Servers Page -->
+<section class="hero" id="gameservers">
+  <div>
+    <small>GAME SERVER HOSTING</small>
+    <h2>Choose Your <span>Game Server</span><br>Plan</h2>
+    <p>Select the perfect RAM plan for your Minecraft, ARK, Rust or other game servers. Upgrade anytime with zero downtime.</p>
+  </div>
+
+<div class="server-box">
+      <img src="mc.png" alt="Server Core" />
+</div>
+</section>
+
+<section class="features">
+  <div class="feature-card">
+    <h3>🔴 Explorer</h3>
+    <p>⚙️ CPU: 1 Core<br>🧠 RAM: 2GB<br>💾 Storage: 10GB<br>🎮 Slots: 10<br>🚀 24/7 Online</p>
+    <strong>💰 LKR 300 / $1</strong><br><br>
+    <button class="btn-primary">Order Now</button>
+  </div>
+
+  <div class="feature-card">
+    <h3>🔵 Adventurer</h3>
+    <p>⚙️ CPU: 2 Cores<br>🧠 RAM: 4GB<br>💾 Storage: 20GB<br>🎮 Slots: 20<br>🚀 24/7 Online</p>
+    <strong>💰 LKR 600 / $2</strong><br><br>
+    <button class="btn-primary">Order Now</button>
+  </div>
+
+  <div class="feature-card" style="border:2px solid #c084fc; box-shadow:0 0 40px rgba(192,132,252,0.4)">
+    <h3>🟠 Champion (Most Popular)</h3>
+    <p>⚙️ CPU: 4 Cores<br>🧠 RAM: 8GB<br>💾 Storage: 40GB<br>🎮 Slots: 30+<br>🚀 24/7 Online</p>
+    <strong>💰 LKR 1,200 / $4</strong><br><br>
+    <button class="btn-primary">Order Now</button>
+  </div>
+
+  <div class="feature-card">
+    <h3>🟡 Guardian</h3>
+    <p>⚙️ CPU: 6 Cores<br>🧠 RAM: 12GB<br>💾 Storage: 60GB<br>🎮 Slots: 50<br>🚀 24/7 Online</p>
+    <strong>💰 LKR 1,800 / $6</strong><br><br>
+    <button class="btn-primary">Order Now</button>
+  </div>
+
+  <div class="feature-card">
+    <h3>🟢 Legendary</h3>
+    <p>⚙️ CPU: 8 Cores<br>🧠 RAM: 16GB<br>💾 Storage: 80GB<br>🎮 Slots: 80+<br>🚀 24/7 Online</p>
+    <strong>💰 LKR 2,400 / $8</strong><br><br>
+    <button class="btn-primary">Order Now</button>
+  </div>
+
+  <div class="feature-card">
+    <h3>🔵 Elite</h3>
+    <p>⚙️ CPU: 12 Cores<br>🧠 RAM: 24GB<br>💾 Storage: 120GB<br>🎮 Slots: Unlimited<br>💎 Priority Support</p>
+    <strong>💰 LKR 3,600 / $12</strong><br><br>
+    <button class="btn-primary">Order Now</button>
+  </div>
+
+  <div class="feature-card">
+    <h3>🟣 Mythic</h3>
+    <p>⚙️ CPU: 16 Cores<br>🧠 RAM: 48GB<br>💾 Storage: 500GB<br>🎮 Slots: Unlimited<br>💎 Priority + Advanced Setup</p>
+    <strong>💰 LKR 7,200 / $24</strong><br><br>
+    <button class="btn-primary">Order Now</button>
+  </div>
+
+  <div class="feature-card" style="border:2px solid gold; box-shadow:0 0 50px rgba(255,215,0,0.6)">
+    <h3>👑 Titan</h3>
+    <p>⚙️ CPU: 24 Cores<br>🧠 RAM: 128GB<br>💾 Storage: 2TB<br>🎮 Slots: Unlimited<br>💎 Dedicated Resources<br>💎 Custom Setup</p>
+    <strong>💰 LKR 14,400 / $48</strong><br><br>
+    <button class="btn-primary">Order Now</button>
+  </div>
+</section>
+
+<footer>
+  © 2026 Adven HOSTING™. All rights reserved.
+</footer>
+
+
+
+
+</html>
